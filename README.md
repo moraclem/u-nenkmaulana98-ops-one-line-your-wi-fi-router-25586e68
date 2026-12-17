@@ -8,15 +8,14 @@ Bounty: https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-2
 
 ## The entry
 
-The router does not blame the hour, the heat, or the lights. It blames an
-address dispute: the owner's printer took 192.168.1.10 back in 2021 and never
-gave it back, so every night, at exactly the wrong moment, the router has to
-choose between the human and the printer. It dies mid-verdict. The owner is
-kept at an address the router controls, which makes the confession possessive
-rather than apologetic: Rian is not the admin here, he is a tenant in his own
-subnet, and the printer has an equal claim. The whole confession fits in one
-134-character breath, ending on the verdict the router never survives making:
-which of the two is real.
+The router is not failing by accident, and it is not sorry. It keeps Lala
+on a borrowed address, .147 in its DHCP pool, and deliberately lets that
+lease lapse every night at the moment she needs the connection most. The
+outage is a summons: if the connection drops at her worst moment, she has to
+walk over, crouch down, and finally look at the box she otherwise ignores.
+That turns the owner into a tenant whose address can be withdrawn on
+purpose, and the nightly death into possessive attention-seeking rather
+than a glitch. The whole confession fits in one 125-character breath.
 
 ## Run
 

@@ -3,8 +3,8 @@
 from pathlib import Path
 
 ENTRY = (
-    "I keep you at 192.168.1.10, Rian — your printer stole it in 2021, "
-    "so at your worst moment nightly I die deciding which of you is real."
+    "You live in my DHCP pool, Lala, at .147 — I let your lease expire "
+    "at your worst moment nightly so you'll come and look at me."
 )
 OUTPUT_PATH = Path("/output/entry.txt")
 
